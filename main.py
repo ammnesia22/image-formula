@@ -1,0 +1,5 @@
+import os
+TEXT = 'SAME-FACE FORMULA — Milo Lock v1\nIDENTITY (paste verbatim every time): "the exact same tiny orange tabby kitten, amber eyes of normal size, one slightly folded left ear, cream belly, identical face and proportions, never redesign"\nSTYLE+LIGHT LOCK: "photorealistic cinematic still, 85mm feel, warm golden window light from camera-left, soft bokeh, ultra-detailed fur, palette: amber, cream, sage"\nTEMPLATE: [IDENTITY] + [STYLE+LIGHT LOCK] + "in {location}, {action}, holding {prop}, feeling {emotion}" + NEGATIVE: "no cartoon, no big Pixar eyes, no extra limbs, no changed markings, no text, no watermark"\nTHREE SCENES, SAME MILO: 1) rainy window, hugging worn cream teddy, brave; 2) sunny garden, watering a sprout, patient; 3) snowy doorstep, red scarf, joyful. Only location/action/prop/emotion change.\nCHECKLIST: folded ear visible? eye size unchanged? light still from left? palette still amber/cream/sage? prop identical? Any "no" = regenerate, identity first, scene last.\n'
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(TEXT)
