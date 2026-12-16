@@ -1,0 +1,7 @@
+CHARACTER LOCK FORMULA (reusable across scenes)
+[IDENTITY] "the exact same [CHARACTER: species, age, face shape, eye color/size, fur/skin color pattern, one unique mark] in every image, identical face and proportions, do not redesign"
+[STYLE] "photorealistic cinematic still, shallow depth of field, warm golden window light, soft bokeh, ultra-detailed fur/skin texture"
+[SCENE SLOT] replace only: {location}, {action}, {emotion}, {prop held}
+[CONSISTENCY ANCHORS] always repeat verbatim: the unique mark, the prop description, the color palette (3 named colors), camera distance (medium close-up), lens feel (85mm)
+[NEGATIVE] "no cartoon, no Pixar eyes, no extra limbs, no changed markings, no text, no watermark, no second character unless specified"
+CHECKLIST before accepting: 1) unique mark visible 2) eye size unchanged 3) palette matches 4) prop identical 5) light direction same. If any fail, regenerate with identity block first, scene last.
