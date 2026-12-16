@@ -10,4 +10,4 @@ Built by Ammnesia Studio for the make.fun bounty "One Formula, Same Face: A Reus
 ![rank](https://make.fun/badge/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631/ammnesia22/image-formula/rank.svg)
 ![reward](https://make.fun/badge/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631/ammnesia22/image-formula/reward.svg)
 
-Bounty: https://make.fun/bounty/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631
+[Enter this bounty on make.fun](https://make.fun/bounty/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631)
